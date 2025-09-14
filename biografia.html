@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* Quitar subrayado de los enlaces */
+    a {
+      text-decoration: none;
+      color: black;  
+      font-weight: bold;
+    }
+    a:hover {
+      color: blue;
+    }
+    #menu {
+      background-color: rgb(15, 147, 235);
+      width: 200px;
+      padding: 15px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;  /* menú alineado a la izquierda */
+}
+    /* Contenedor principal */
+    #container {
+      width: 800px;
+      margin: 0 auto; /* <-- Centra el bloque en la pantalla */
+    }
+
+    /* Contenedor del texto + imagen */
+    #content {
+      background-color:#EEEEEE;
+      height:400px;
+      width:600px;
+      float:left;
+      display: flex;          
+      padding: 10px;
+      box-sizing: border-box; 
+    }
+
+    #content .left {
+      width: 200px; 
+      text-align: center; /* Centrar imagen y link */
+    }
+
+    #content img {
+      width: 180px;          
+      height: auto;
+    }
+
+    #content .right {
+      flex: 1;               
+      text-align: justify;
+      padding-left: 15px;
+    }
+
+    #content h2 {
+      text-align: center;
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div id="header" style="background-color:#00eeff; text-align:center;">
+      <h1 style="margin-bottom:0;">ALBERT EINSTEIN</h1>  
+    </div>
+
+    <div id="menu" style="background-color:rgb(15, 136, 235);height:400px;width:200px;float:left;">
+      <b>Menu</b><br>
+      <a href="inicio.html">INICIO</a><br>
+      <a href="biografia.html">BIOGRAFIA</a><br>
+      <a href="galeria.html">GALERIA</a><br>
+      <a href="aportacion.html">DESCUBRIMIENTOS</a><br>
+    </div>
+
+    <div id="content">
+      <!-- Columna izquierda -->
+      <div class="left">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg" 
+             alt="Albert Einstein">
+        <br>
+        <!-- Enlace debajo de la imagen -->
+        <a href="https://es.wikipedia.org/wiki/Albert_Einstein" target="_blank">
+          Ver biografía completa
+        </a>
+      </div>
+
+      <!-- Columna derecha -->
+      <div class="right">
+        <h2>BIOGRAFÍA</h2>
+        <p>
+          Albert Einstein nació en Ulm, Alemania, el 14 de marzo de 1879, en el seno de una familia judía. 
+          Sus padres eran Hermann Einstein y Pauline Koch. Albert cursó sus estudios primarios en una escuela 
+          católica; un periodo difícil que sobrellevaría gracias a las clases de violín que le daría su madre 
+          y a la introducción al álgebra que le descubriría su tío Jacob.
+          <br><br>
+          Einstein era excelente en matemáticas y física pero no se interesaba por las otras materias, comenzó 
+          a estudiar matemáticas a la edad de 12 años. Se interesó por el álgebra y la geometría y a los 15 años, 
+          sin tutor ni guía, comenzó el estudio del cálculo infinitesimal. Otro de sus tíos incentivó sus intereses 
+          científicos en su adolescencia proporcionándole libros de ciencia.
+        </p>
+      </div>
+    </div>
+
+    <div id="footer" style="background-color:#e2cea8;clear:both;text-align:center;">
+      Copyright © W3Schools.com
+    </div>
+  </div>
+</body>
+</html>

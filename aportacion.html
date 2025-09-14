@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* Quitar subrayado de los enlaces */
+    a {
+      text-decoration: none;
+      color: black;  
+      font-weight: bold;
+    }
+    a:hover {
+      color: blue;
+    }
+
+    /* Contenedor principal */
+    #container {
+      width: 800px;
+      margin: 0 auto;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Menú lateral igual que antes */
+    #menu {
+      background-color: rgb(15, 136, 235);
+      width: 200px;
+      height: 400px;
+      padding: 20px;
+      box-sizing: border-box;
+      float: left;
+    }
+
+    #menu b {
+      display: block;
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    #menu a {
+      display: block;
+      margin-bottom: 15px; /* Espaciado uniforme */
+      color: white;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    #menu a:hover {
+      color: #ffeb3b;
+    }
+
+    /* Parte gris para los descubrimientos */
+    #content {
+      background-color: #EEEEEE;
+      height: 400px;
+      width: 600px;
+      float: left;
+      padding: 10px;
+      box-sizing: border-box;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      position: relative;
+    }
+
+    /* Título arriba de los cuadros */
+    #content h2 {
+      width: 100%;
+      text-align: center;
+      margin: 0 0 15px 0;
+      color: #333;
+      font-size: 18px;
+    }
+
+    /* Cada cuadro de descubrimiento */
+    .card {
+      width: 130px;
+      height: 130px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      text-align: center;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card img {
+      width: 100%;
+      height: 80px;
+      object-fit: cover;
+    }
+
+    .card a {
+      display: block;
+      padding: 5px;
+      background: #f0f0f0;
+      color: black;
+      font-weight: bold;
+      font-size: 12px;
+      text-decoration: none;
+    }
+
+    .card a:hover {
+      background: #ccc;
+      color: blue;
+    }
+
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div id="header" style="background-color:#00eeff; text-align:center;">
+      <h1 style="margin-bottom:0;">ALBERT EINSTEIN</h1>  
+    </div>
+
+    <div id="menu">
+      <b>Menu</b>
+      <a href="inicio.html">INICIO</a>
+      <a href="biografia.html">BIOGRAFIA</a>
+      <a href="galeria.html">GALERIA</a>
+      <a href="aportacion.html">DESCUBRIMIENTOS</a>
+    </div>
+
+    <div id="content">
+      <h2>DESCUBRIMIENTOS DE ALBERT EINSTEIN</h2>
+
+      <div class="card">
+        <img src="1.jpg" alt="Energía nuclear">
+        <a href="https://es.wikipedia.org/wiki/Energ%C3%ADa_nuclear" target="_blank">Energía Nuclear</a>
+      </div>
+
+      <div class="card">
+        <img src="2.jpg" alt="Efecto fotoeléctrico">
+        <a href="https://es.wikipedia.org/wiki/Efecto_fotoel%C3%A9ctrico" target="_blank">Efecto Fotoeléctrico</a>
+      </div>
+
+      <div class="card">
+        <img src="3..jpg" alt="Relatividad">
+        <a href="https://es.wikipedia.org/wiki/Teor%C3%ADa_de_la_relatividad" target="_blank">Teoría de la Relatividad</a>
+      </div>
+
+      <div class="card">
+        <img src="4.jpg" alt="Movimiento browniano">
+        <a href="https://es.wikipedia.org/wiki/Movimiento_browniano" target="_blank">Movimiento Browniano</a>
+      </div>
+      <div class="card">
+        <img src="RELA3.jpg" alt="Efecto fotoeléctrico">
+        <a href="https://es.wikipedia.org/wiki/Efecto_fotoel%C3%A9ctrico" target="_blank">Efecto Fotoeléctrico</a>
+      </div>
+
+      <div class="card">
+        <img src="5.jpg" alt="Relatividad">
+        <a href="https://es.wikipedia.org/wiki/Teor%C3%ADa_de_la_relatividad" target="_blank">Teoría de la Relatividad</a>
+      </div>
+
+      <div class="card">
+        <img src="6.jpg" alt="Movimiento browniano">
+        <a href="https://es.wikipedia.org/wiki/Movimiento_browniano" target="_blank">Movimiento Browniano</a>
+      </div>
+
+
+    </div>
+
+    <div id="footer" style="background-color:#e2cea8;clear:both;text-align:center;">
+      Copyright © W3Schools.com
+    </div>
+  </div>
+</body>
+</html>
